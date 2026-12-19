@@ -1,5 +1,4 @@
 {
-  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "goalwrighte",
   "displayName": "Goalwrighte",
   "version": "0.2.0",

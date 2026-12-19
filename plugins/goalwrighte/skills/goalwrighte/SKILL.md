@@ -10,13 +10,10 @@ journey in a real browser and reports what it saw. The `goalwrighte` MCP server 
 
 ## First use
 
-If a tool answers 401, the person hasn't signed in yet. Tell them how:
-
-- Claude Code: run `/mcp`, choose `goalwrighte`, then Authenticate.
-- Codex: run `codex mcp login goalwrighte`.
-- Antigravity: the sign-in page opens when the plugin's MCP server connects.
-
-A browser opens, where they sign in or create an account and choose a Workspace.
+If a tool answers 401, the person hasn't signed in yet. Ask them to authenticate the
+`goalwrighte` server in their agent's list of MCP servers. A browser opens, where they sign in
+or create an account and choose a Workspace. The steps for each agent are in
+[the setup guide](https://github.com/Nemesisesq/goalwrighte-plugins#readme).
 
 ## Check a feature
 
