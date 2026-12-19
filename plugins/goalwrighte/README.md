@@ -10,17 +10,13 @@ step. You decide whether it passed.
   add Sites, write Goals, start Runs, and read their results and screenshots.
 - **The `goalwrighte` skill**, which tells the agent when to run a Goal and how to report it.
 
-The plugin has no hooks and no scripts, and runs nothing on your computer.
+The plugin runs nothing on your computer.
 
 ## Set up
 
-Install the plugin, then sign in when your agent asks. A browser opens Goalwrighte, where you sign
-in and choose the Workspace the agent acts in.
-
-- **Claude Code:** run `/plugin install goalwrighte --marketplace Nemesisesq/goalwrighte-plugins`,
-  then `/mcp`, choose `goalwrighte` and Authenticate.
-- **Codex:** run `codex mcp login goalwrighte`.
-- **Antigravity:** sign in when the browser opens.
+Add the plugin, then sign in when your agent asks. A browser opens Goalwrighte, where you sign
+in and choose the Workspace the agent acts in. The steps for each agent are in
+[the setup guide](https://github.com/Nemesisesq/goalwrighte-plugins#readme).
 
 Runs need an app at a public URL. A new Site gets 3 read-only Runs. Prove that you control the Site,
 with a DNS record or a file it serves, to run Goals that send forms or sign in.
