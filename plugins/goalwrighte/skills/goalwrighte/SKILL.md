@@ -1,6 +1,6 @@
 ---
 name: goalwrighte
-description: Check a web feature in a real browser with Goalwrighte. Use after building or changing something a user sees on a deployed web app, when the user asks to QA, UAT, test or check a user journey (sign up, checkout, a form), or to check a bug report.
+description: Check a WordPress site or another web feature in a real browser with Goalwrighte. Use after building or changing something a user sees on a deployed web app, when the user asks to QA, UAT, test or check a user journey (sign up, checkout, a form), or to check a bug report.
 ---
 
 # Goalwrighte
@@ -13,7 +13,26 @@ journey in a real browser and reports what it saw. The `goalwrighte` MCP server 
 If a tool answers 401, the person hasn't signed in yet. Ask them to authenticate the
 `goalwrighte` server in their agent's list of MCP servers. A browser opens, where they sign in
 or create an account and choose a Workspace. The steps for each agent are in
-[the setup guide](https://github.com/Nemesisesq/goalwrighte-plugins#readme).
+[the setup guide](https://github.com/Raven-Cable/goalwrighte-plugins#readme).
+
+## WordPress staging
+
+- Confirm the Workspace and exact, reachable staging origin with `list_sites`. If account
+  approval is pending, stop until approved and reconnect. For LocalWP, DDEV or localhost
+  visible only on the developer’s machine, ask for a hosted staging copy. Leave access
+  controls in place. Never switch to production to make a check work.
+- For a visitor, try a read-only Goal that follows Contact from the home page and
+  checks the visible form labels and Send button without filling or submitting anything.
+  Adapt labels to the site. Do not claim delivery from a visible form.
+- For a signed-in profile check, confirm Origin proof and use `read_sign_in_config`
+  and `site_credential_status`. If setup is missing, direct the Owner to configure
+  WordPress sign-in and store a dedicated staging Subscriber credential on the dashboard.
+  Never ask for a password. Use `read_goal` to confirm the chosen Goal requires sign-in.
+  For a new dedicated Goal, use `set_goal_sign_in` with `needs_sign_in` true before
+  `start_run`. Leave shared visitor Goals unchanged.
+- Check for a visible profile field without saving changes. Never publish, purchase
+  or submit an enquiry as part of these examples. Report the Run link and the first
+  failed or uncertain step from `read_run_evidence`, omitting personal data.
 
 ## Check a feature
 
