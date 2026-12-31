@@ -7,8 +7,8 @@
   "repository": "https://github.com/Nemesisesq/goalwrighte-plugins",
   "license": "MIT",
   "keywords": ["qa", "uat", "testing", "browser", "acceptance"],
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "skills": "./plugins/goalwrighte/skills/",
+  "mcpServers": "./plugins/goalwrighte/.mcp.json",
   "interface": {
     "displayName": "Goalwrighte",
     "shortDescription": "Plain-language browser QA",
@@ -26,8 +26,8 @@
       "Why did my last Goalwrighte Run fail?"
     ],
     "brandColor": "#2F5BEA",
-    "composerIcon": "./assets/logo.svg",
-    "logo": "./assets/logo.svg"
+    "composerIcon": "./plugins/goalwrighte/assets/logo.svg",
+    "logo": "./plugins/goalwrighte/assets/logo.svg"
   },
   "extensions": {
     "com.openai": {
